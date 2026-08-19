@@ -3,3 +3,5 @@ basic steps to git
 stage (git add)
 commit (git commit)
 push to remote repo (git push)
+want to test just adding one file
+so just editing testing text file
